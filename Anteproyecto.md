@@ -16,7 +16,7 @@
 ## Flujo de tareas
 ![image](https://user-images.githubusercontent.com/108761313/202358143-3f6b7ef7-7711-49d2-850d-a1d737311a4f.png)
 ## Cuadro de objetos con metodología OOUX
-![image](https://user-images.githubusercontent.com/108761313/202358409-856e0fcd-968c-4cd0-a82e-d3e9911d0745.png)
+![image](https://user-images.githubusercontent.com/108761313/202360622-da122600-b760-47b0-965e-a722c6ed118a.png)
 ## Prototipo de alta fidelidad
 [Trade-off](https://www.figma.com/file/B0thBrhqlOHvRqOqa4N0rw/Untitled?node-id=0%3A1&t=fwpdSCktvNwYJ78i-0)
 ## Validación con al menos 5 usuarios
